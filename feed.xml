@@ -5,8 +5,8 @@
      xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>백원태의 아침 브리핑</title>
-    <link>https://kokbko.github.io/cgm-remote-monitor/</link>
-    <atom:link href="https://kokbko.github.io/cgm-remote-monitor/feed.xml" rel="self" type="application/rss+xml"/>
+    <link>https://raw.githubusercontent.com/kokbko/cgm-remote-monitor/podcast/</link>
+    <atom:link href="https://raw.githubusercontent.com/kokbko/cgm-remote-monitor/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>매일 아침 6시, 백원태 님을 위한 오늘의 일정·건강·날씨·뉴스 브리핑</description>
     <language>ko</language>
     <copyright>백원태</copyright>
@@ -26,7 +26,7 @@
     <item>
       <title>2026년 12월 13일 일요일 아침 브리핑</title>
       <description>오늘의 일정: 왜관 1박 2일 배차에서 복귀하는 날. 다가오는 일정으로 12월 17일 장애인콜택시 사전예약, 12월 18일 강북삼성병원 내분비내과 진료, 12월 19일부터 20일 왜관 배차, 12월 27일 LG U+ 제휴 네이버 바이브 이용 종료, 12월 31일 네이버 바이브 서비스 종료와 경기지역화폐 개정 약관 거부 의사 기한을 짚어 드립니다. 날씨: 별내동 구름 많음 2도, 낮 최고 8도 최저 2도, 미세먼지 좋음. 건강: 오전 8시 25분 혈당 121, 최근 1주일 평균 혈당 172로 전주보다 6퍼센트 상승. 마루는 태어난 지 205일째. 챙길 일: 알리익스프레스 관세 33,740원 현금 환급 회신 기한이 오늘 오전 10시 57분경. 뉴스: 조희대 대법원장 탄핵소추안 가결 여파로 연말 국회 공전, 서울 약수역 사거리 돌진 사고 60대 운전자 구속영장 신청, 전국 시속 55킬로미터 강풍과 강원 산지 최대 40센티미터 눈. AI 소식: 오픈AI 첫 AI 하드웨어 기기 출시 내년 연기, GPT-6.3 아스트라 공개와 클로드 듀엣·메타 뮤즈 한국 정식 출시. 증시: 12월 11일 마감 코스피 5,064.32로 5.36퍼센트 하락.</description>
-      <link>https://kokbko.github.io/cgm-remote-monitor/</link>
+      <link>https://raw.githubusercontent.com/kokbko/cgm-remote-monitor/podcast/</link>
       <enclosure url="https://raw.githubusercontent.com/kokbko/cgm-remote-monitor/podcast/episodes/2026-12-13.mp3" length="4335951" type="audio/mpeg"/>
       <guid isPermaLink="false">morning-briefing-2026-12-13</guid>
       <pubDate>Sun, 13 Dec 2026 06:00:00 +0900</pubDate>
