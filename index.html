@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>백원태의 아침 브리핑</title>
+<meta name="description" content="매일 아침 6시, 백원태 님을 위한 오늘의 일정·건강·날씨·뉴스 브리핑">
+<style>
+  :root { --ink:#1c1c1e; --sub:#6b6b70; --line:#e5e5ea; --accent:#0a84ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:32px 20px 64px; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif; color:var(--ink); background:#fafafa; }
+  main { max-width:560px; margin:0 auto; }
+  .cover { width:180px; height:180px; border-radius:22px; display:block; margin:0 auto 20px; box-shadow:0 8px 24px rgba(0,0,0,.15); }
+  h1 { font-size:26px; text-align:center; margin:0 0 6px; letter-spacing:-.4px; }
+  .sub { text-align:center; color:var(--sub); font-size:15px; line-height:1.5; margin:0 0 28px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px 18px 20px; margin-bottom:16px; }
+  .ep-title { font-size:17px; font-weight:700; margin:0 0 4px; }
+  .ep-meta { color:var(--sub); font-size:13px; margin:0 0 14px; }
+  audio { width:100%; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; }
+  button, a.btn { flex:1 1 auto; text-align:center; font-size:15px; font-weight:600; padding:12px 16px; border-radius:12px; border:1px solid var(--line); background:#fff; color:var(--ink); cursor:pointer; text-decoration:none; }
+  button:active { background:#f2f2f7; }
+  .primary { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .url { margin-top:12px; font-size:12px; color:var(--sub); word-break:break-all; font-family:ui-monospace,monospace; }
+  h2 { font-size:15px; margin:28px 0 8px; }
+  ol { padding-left:20px; color:var(--sub); font-size:14px; line-height:1.7; margin:0; }
+  footer { text-align:center; color:#a1a1a6; font-size:12px; margin-top:36px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="cover" src="cover.jpg" alt="백원태의 아침 브리핑 커버">
+  <h1>백원태의 아침 브리핑</h1>
+  <p class="sub">매일 아침 6시, 백원태 님을 위한<br>오늘의 일정·건강·날씨·뉴스 브리핑</p>
+
+  <div class="card">
+    <p class="ep-title">2026년 12월 13일 일요일 아침 브리핑</p>
+    <p class="ep-meta">2026년 12월 13일 오전 6시 · 3분</p>
+    <audio controls preload="metadata" src="episodes/2026-12-13.mp3"></audio>
+    <div class="url">episodes/2026-12-13.mp3</div>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <button class="primary" id="copy">RSS 주소 복사</button>
+      <a class="btn" href="feed.xml">feed.xml 열기</a>
+    </div>
+    <div class="url" id="rss">https://kokbko.github.io/morning-briefing-podcast/feed.xml</div>
+  </div>
+
+  <h2>애플 팟캐스트에서 구독하기</h2>
+  <ol>
+    <li>아이폰에서 <b>팟캐스트</b> 앱을 엽니다.</li>
+    <li>보관함 탭에서 오른쪽 위 <b>···</b> → <b>URL로 팟캐스트 추가</b>를 누릅니다.</li>
+    <li>위의 RSS 주소를 붙여 넣고 <b>팔로우</b>를 누릅니다.</li>
+  </ol>
+
+  <footer>백원태의 아침 브리핑 · RSS 2.0</footer>
+</main>
+<script>
+  document.getElementById('copy').addEventListener('click', async function () {
+    var url = document.getElementById('rss').textContent.trim();
+    var btn = this;
+    try { await navigator.clipboard.writeText(url); btn.textContent = '복사했어요'; }
+    catch (e) { window.prompt('아래 주소를 복사하세요', url); }
+    setTimeout(function () { btn.textContent = 'RSS 주소 복사'; }, 2000);
+  });
+</script>
+</body>
+</html>
