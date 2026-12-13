@@ -2,8 +2,8 @@
 
 매일 아침 6시, 백원태 님을 위한 오늘의 일정·건강·날씨·뉴스 브리핑 팟캐스트입니다.
 
-- 팟캐스트 페이지: https://raw.githubusercontent.com/kokbko/cgm-remote-monitor/podcast/
-- RSS 피드: https://raw.githubusercontent.com/kokbko/cgm-remote-monitor/podcast/feed.xml
+- 팟캐스트 페이지: https://kokbko.github.io/cgm-remote-monitor/
+- RSS 피드: https://kokbko.github.io/cgm-remote-monitor/feed.xml
 - 커버 아트: `cover.jpg` (1600×1600)
 - 에피소드: `episodes/YYYY-MM-DD.mp3`
 
