@@ -10,7 +10,7 @@
     <description>매일 아침 6시, 백원태 님을 위한 오늘의 일정·건강·날씨·뉴스 브리핑</description>
     <language>ko</language>
     <copyright>백원태</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 06:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:00:00 +0900</lastBuildDate>
     <generator>Pickle</generator>
     <itunes:author>백원태</itunes:author>
     <itunes:summary>매일 아침 6시, 백원태 님을 위한 오늘의 일정·건강·날씨·뉴스 브리핑</itunes:summary>
@@ -23,6 +23,18 @@
     <itunes:category text="News">
       <itunes:category text="Daily News"/>
     </itunes:category>
+    <item>
+      <title>2026년 12월 17일 목요일 아침 브리핑</title>
+      <description>오늘의 일정: 오전 8시 5분 장애인콜택시 사전예약 전화, 오전 10시 10분 출석체크·야놀자 무료 드로우, 오후 1시 홈 마리나 속초 당첨 발표, 오후 2시 메리다 카본 로드 매물 알림. 다가오는 일정으로 내일 12월 18일 강북삼성병원 내분비내과 진료와 희망케어센터 생일 선물 방문, 12월 24일 다산지금 A3 당첨 발표, 1월 20일 산림복지서비스이용권 결과를 짚어 드립니다. 날씨: 별내동 영상 4도 약한 이슬비, 낮 최고 5도 최저 3도, 초미세먼지 좋음. 건강: 새벽 5시 44분 혈당 74로 내려가는 추세, 마루는 태어난 지 210일째. 뉴스: 19일 마이애미 한미 정상회담, 조희대 대법원장 탄핵심판 평의와 서울북부지법원장 사의, 북한 서해상 단거리 탄도미사일 발사. AI 소식: 미국 4개 주 법무장관의 고위험 AI 모델 출시 중단 공동 소송, 구글 제미나이 에이전트·네이버 버드 한국 출시. 강원랜드·남양주시 복지 소식, 증시: 코스피 5,039.69, 삼성전자 174,000원, LG에너지솔루션 359,500원. 메일함과 확인 사항 안내.</description>
+      <link>https://kokbko.github.io/cgm-remote-monitor/</link>
+      <enclosure url="https://raw.githubusercontent.com/kokbko/cgm-remote-monitor/podcast/episodes/2026-12-17.mp3" length="11381069" type="audio/mpeg"/>
+      <guid isPermaLink="false">morning-briefing-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0900</pubDate>
+      <itunes:duration>04:44</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>오늘의 일정, 날씨, 혈당, 마루, 뉴스 3건, AI 뉴스 2건, 증시를 담은 약 4분 44초 아침 브리핑입니다.</itunes:summary>
+    </item>
     <item>
       <title>2026년 12월 16일 수요일 아침 브리핑</title>
       <description>별내동 날씨(영상 4~6도·오전 9시경부터 비), 현재 혈당(122 mg/dL), 오늘·다가오는 일정(내일 장애인콜택시 예약 D-1, 18일 강북삼성병원 D-2), 국내·AI 뉴스, 강원랜드·남양주 소식, 증시 마감 시황을 전합니다.</description>
